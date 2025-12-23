@@ -1,0 +1,51 @@
+
+ADMINISTRATOR REPORT
+====================
+Generated: 2025-12-23 20:36:30
+Administrator: admin1
+
+TARIFFS:
+  1. Бесплатный           | $    0.00 |   2 subscriptions | $      0.00
+  2. Базовый              | $  299.00 |   2 subscriptions | $    598.00
+  3. Премиум              | $  599.00 |   2 subscriptions | $   1198.00
+  4. Семейный             | $  999.00 |   2 subscriptions | $   1998.00
+  5. Студенческий         | $  199.00 |   2 subscriptions | $    398.00
+
+SUBSCRIPTIONS:
+Active Subscriptions: 0
+Expired Subscriptions: 10
+Total Subscriptions: 10
+
+USERS:
+- ivan_ivanov (ivan@example.com) [Listener] [ACTIVE]
+- anna_smith (anna@example.com) [Listener] [ACTIVE]
+- alex_johnson (alex@example.com) [Listener] [ACTIVE]
+- maria_brown (maria@example.com) [Listener] [ACTIVE]
+- david_wilson (david@example.com) [Listener] [ACTIVE]
+- sophia_miller (sophia@example.com) [Listener] [ACTIVE]
+- james_davis (james@example.com) [Listener] [ACTIVE]
+- emma_garcia (emma@example.com) [Listener] [ACTIVE]
+- daniel_martinez (daniel@example.com) [Listener] [ACTIVE]
+- olivia_rodriguez (olivia@example.com) [Listener] [ACTIVE]
+- Michael Jackson (michael@example.com) [Artist]
+- Madonna (madonna@example.com) [Artist]
+- Eminem (eminem@example.com) [Artist]
+- Beyoncé (beyonce@example.com) [Artist]
+- Queen (queen@example.com) [Artist]
+- Rihanna (rihanna@example.com) [Artist]
+- Ed Sheeran (ed@example.com) [Artist]
+- Taylor Swift (taylor@example.com) [Artist]
+- Billie Eilish (billie@example.com) [Artist]
+- Arctic Monkeys (arctic@example.com) [Artist]
+- admin1 (admin1@music.com) [Admin]
+- admin2 (admin2@music.com) [Admin]
+- admin3 (admin3@music.com) [Admin]
+
+STATISTICS:
+- Total Tariffs: 5
+- Active Subscriptions: 0
+- Total Users: 23
+  - Listeners: 10
+  - Artists: 10
+  - Administrators: 3
+- Total Revenue: $4192.00

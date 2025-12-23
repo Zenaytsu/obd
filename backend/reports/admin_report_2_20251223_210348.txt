@@ -1,0 +1,83 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                    ADMINISTRATOR REPORT                      ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  Generated: 2025-12-23 21:03:48                                      ║
+║  Administrator: admin2                                 ║
+║                                                              ║
+╠══════════════════════════════════════════════════════════════╣
+║                         TARIFFS                              ║
+╠══════════════════════════════════════════════════════════════╣
+│   1 │ Бесплатный           │ $    0.00 │   2 subs │ $      0.00 │
+│   2 │ Базовый              │ $  299.00 │   2 subs │ $    598.00 │
+│   3 │ Премиум              │ $  599.00 │   2 subs │ $   1198.00 │
+│   4 │ Семейный             │ $  999.00 │   2 subs │ $   1998.00 │
+│   5 │ Студенческий         │ $  199.00 │   2 subs │ $    398.00 │
+╠══════════════════════════════════════════════════════════════╣
+║                       SUBSCRIPTIONS                          ║
+╠══════════════════════════════════════════════════════════════╣
+Active Subscriptions: 0
+Expired Subscriptions: 10
+Total Subscriptions: 10
+╠══════════════════════════════════════════════════════════════╣
+║                          USERS                               ║
+╠══════════════════════════════════════════════════════════════╣
+├─ ivan_ivanov (ivan@example.com) [Listener] Sub: ✓
+├─ anna_smith (anna@example.com) [Listener] Sub: ✓
+├─ alex_johnson (alex@example.com) [Listener] Sub: ✓
+├─ maria_brown (maria@example.com) [Listener] Sub: ✓
+├─ david_wilson (david@example.com) [Listener] Sub: ✓
+├─ sophia_miller (sophia@example.com) [Listener] Sub: ✓
+├─ james_davis (james@example.com) [Listener] Sub: ✓
+├─ emma_garcia (emma@example.com) [Listener] Sub: ✓
+├─ daniel_martinez (daniel@example.com) [Listener] Sub: ✓
+├─ olivia_rodriguez (olivia@example.com) [Listener] Sub: ✓
+├─ Michael Jackson (michael@example.com) [Artist]
+├─ Madonna (madonna@example.com) [Artist]
+├─ Eminem (eminem@example.com) [Artist]
+├─ Beyoncé (beyonce@example.com) [Artist]
+├─ Queen (queen@example.com) [Artist]
+├─ Rihanna (rihanna@example.com) [Artist]
+├─ Ed Sheeran (ed@example.com) [Artist]
+├─ Taylor Swift (taylor@example.com) [Artist]
+├─ Billie Eilish (billie@example.com) [Artist]
+├─ Arctic Monkeys (arctic@example.com) [Artist]
+├─ Алла Пугачева (alla@example.com) [Artist]
+├─ Филипп Киркоров (filipp@example.com) [Artist]
+├─ Владимир Высоцкий (vysotsky@example.com) [Artist]
+├─ Кино (kino@example.com) [Artist]
+├─ ДДТ (ddt@example.com) [Artist]
+├─ Михаил Круг (krug@example.com) [Artist]
+├─ Любэ (lube@example.com) [Artist]
+├─ Буерак (buerak@example.com) [Artist]
+├─ Земфира (zemfira@example.com) [Artist]
+├─ Игорь Николаев (nikolaev@example.com) [Artist]
+├─ Валерий Меладзе (valeriy@example.com) [Artist]
+├─ Григорий Лепс (leps@example.com) [Artist]
+├─ ANNA ASTI (anna@astiy.com) [Artist]
+├─ Монеточка (monetochka@example.com) [Artist]
+├─ Ночные снайперы (snaypery@example.com) [Artist]
+├─ Ария (ariya@example.com) [Artist]
+├─ Сплин (splean@example.com) [Artist]
+├─ Би-2 (bi2@example.com) [Artist]
+├─ NERVY (nervy@example.com) [Artist]
+├─ Макс Корж (korzh@example.com) [Artist]
+├─ MORGENSHTERN (morgen@example.com) [Artist]
+├─ FACE (face@example.com) [Artist]
+├─ Скриптонит (skript@example.com) [Artist]
+├─ Полина Гагарина (gagarina@example.com) [Artist]
+├─ SEREBRO (serebro@example.com) [Artist]
+└─ admin1 (admin1@music.com) [Admin]
+└─ admin2 (admin2@music.com) [Admin]
+└─ admin3 (admin3@music.com) [Admin]
+╚══════════════════════════════════════════════════════════════╝
+
+STATISTICS:
+├─ Total Tariffs: 5
+├─ Active Subscriptions: 0
+├─ Total Users: 48
+│  ├─ Listeners: 10
+│  ├─ Artists: 35
+│  └─ Administrators: 3
+└─ Total Revenue: $4192.00

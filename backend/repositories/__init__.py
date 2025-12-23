@@ -1,0 +1,7 @@
+from .tariff_repository import TariffRepository
+from .subscription_repository import SubscriptionRepository
+from .listener_repository import ListenerRepository
+from .singer_repository import SingerRepository
+from .admin_repository import AdminRepository
+from .song_repository import SongRepository
+from .album_repository import AlbumRepository
